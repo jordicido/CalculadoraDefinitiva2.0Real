@@ -8,12 +8,21 @@ import java.util.InputMismatchException;
 import java.util.List;
 import java.util.Scanner;
 
+/**
+ * Clase encargada de la entrada y salida del programa
+ * @author jordicido
+ * @version 0.0.1
+ */
 
 public class Menu {
 
     private final CalculadoraService calculadoraService;
     private final Scanner scanner;
 
+    /**
+     * Constructor de la clase Menu
+     * @param calculadoraService objeto del tipo calculadoraService
+     */
     public Menu(CalculadoraService calculadoraService) {
         this.calculadoraService = calculadoraService;
         this.scanner = new Scanner(System.in);
@@ -45,6 +54,10 @@ public class Menu {
         System.out.println("0. Salir");
     }
 
+    /**
+     *
+     * @param opcion
+     */
     private void ejecutarOpcion(int opcion) {
         try {
             switch (opcion) {

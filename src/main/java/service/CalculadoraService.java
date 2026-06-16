@@ -17,6 +17,12 @@ public class CalculadoraService {
     }
 
 
+    /**
+     * Funcion que suma dos numeros y guarda operacion en el historial
+     * @param numero1 Primer numero a sumar
+     * @param numero2 Segundo numero a sumar
+     * @return Devuelve el resultado de sumar numero1 + numero2
+     */
     public double sumar(double numero1, double numero2) {
         double resultado = numero1 + numero2;
         guardarOperacion("Suma", numero1 + " + " + numero2, resultado);
